@@ -1,3 +1,3 @@
 The references for all my assignments will be here.
 
-For Assignment #1 - File Reading/Character Matching/Word Substitution, view the FileReading class. To view the Javadocs for this project, click here.
+For Assignment #1 - File Reading/Character Matching/Word Substitution, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/FileReading">FileReading class<a>. To view the Javadocs for this project, <a href="https://github.com/annemariecabs/Computer-Science-II/blob/master/Javadocs/class-use/ReadFile.html">click here<a>.
