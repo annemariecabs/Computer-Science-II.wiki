@@ -1,3 +1,5 @@
 The references for all my assignments will be here.
 
 For **Assignment #1 - File Reading/Character Matching/Word Substitution**, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/FileReading">FileReading project<a>. To view the Javadocs for this project, <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/ReadFile.html">click here<a>.
+
+For **Assignment #2a - Selection and Merge Sort for an Array of Cards**, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/Sorting%20Cards">FileReading project<a>. To view the Javadocs for the three classes in this project, <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Card.html">click here for Card<a>, <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/CardComparator.html">click here for CardComparator<a>, and <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Deck.html">click here for Deck<a>.
