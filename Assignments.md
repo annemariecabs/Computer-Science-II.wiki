@@ -6,4 +6,4 @@ For **Assignment #2 - Selection and Merge Sort for an Array of Cards**, view the
 
 For **Assignment #3 - Index Maker with Sets/Maps**, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/Index%20Maker">Index Maker project<a>. To view the Javadocs for the three classes in this project, <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/IndexEntry.html">click here for IndexEntry<a>, <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/DocumentIndex.html">click here for DocumentIndex<a>, and <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/IndexMaker.html">click here for IndexMaker<a>.
 
-For **Assignment #4 - Production Line**, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/File Reading">Production Line project<a>. The Javadocs for this project are not yet available.
+For **Assignment #4 - Production Line**, view the <a href="https://github.com/annemariecabs/Computer-Science-II/tree/master/Assignments/Production Line">Production Line project<a>. The Javadocs for this project are not yet available.
