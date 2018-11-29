@@ -12,12 +12,12 @@ For **Deck class** created for Assignment 2, view the <a href="https://annemarie
 
 For **IndexEntry class** created for Assignment 3, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/IndexEntry.html">IndexEntry Javadocs<a>.
 
-For **DocumentIndex class** created for Assignment 3, view the <a href="https://https://annemariecabs.github.io/Computer-Science-II/Javadocs/DocumentIndex.html">DocumentIndex Javadocs<a>.
+For **DocumentIndex class** created for Assignment 3, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/DocumentIndex.html">DocumentIndex Javadocs<a>.
 
-For **IndexMaker class** created for Assignment 3, view the <a href="https://https://annemariecabs.github.io/Computer-Science-II/Javadocs/IndexMaker.html">IndexMaker Javadocs<a>.
+For **IndexMaker class** created for Assignment 3, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/IndexMaker.html">IndexMaker Javadocs<a>.
 
 For **Disk class** created for Assignment 4, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Disk.html">Disk Javadocs<a>.
 
-For **Tower class** created for Assignment 4, view the <a href="https://https://annemariecabs.github.io/Computer-Science-II/Javadocs/Tower.html">Tower Javadocs<a>.
+For **Tower class** created for Assignment 4, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Tower.html">Tower Javadocs<a>.
 
-For **ProductionLine class** created for Assignment 4, view the <a href="https://https://annemariecabs.github.io/Computer-Science-II/Javadocs/ProductionLine.html">ProductionLine Javadocs<a>.
+For **ProductionLine class** created for Assignment 4, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/ProductionLine.html">ProductionLine Javadocs<a>.
