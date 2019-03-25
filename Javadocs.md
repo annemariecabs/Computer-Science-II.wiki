@@ -45,3 +45,11 @@ For the **TTT_HC class** created for Assignment 7, view the <a href="https://ann
 For the **TicTacToeHashMap class** created for Assignment 7, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/TicTacToeHashMap.html">TicTacToeHashMap Javadocs<a>.
 
 For the **TicTacToeMyHashMap class** created for Assignment 7, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/TicTacToeMyHashMap.html">TicTacToeMyHashMap Javadocs<a>.
+
+For the **Message** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Message.html">Message Javadocs<a>.
+
+For the **MessageListNode** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageListNode.html">MessageListNode Javadocs<a>.
+
+For the **MessagePriorityQueue** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessagePriorityQueue.html">MessagePriorityQueue Javadocs<a>.
+
+For the **MessageQueue** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageQueue.html">MessageQueue Javadocs<a>.
