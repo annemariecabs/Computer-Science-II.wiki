@@ -55,3 +55,11 @@ For the **MessagePriorityQueue** created for Assignment 8, view the <a href="htt
 For the **MessageQueue** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageQueue.html">MessageQueue Javadocs<a>.
 
 For the **PriorityQueueTest** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PriorityQueueTest.html">PriorityQueueTest Javadocs<a>.
+
+For the **ChessSquarePanel** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/ChessSquarePanel.html">ChessSquarePanel Javadocs<a>.
+
+For the **Queen** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Queen.html">Queen Javadocs<a>.
+
+For the **PictureYourSolution** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PictureYourSolution.html">PictureYourSolution Javadocs<a>.
+
+For the **EightQueens** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/EightQueens.html">EightQueens Javadocs<a>.
