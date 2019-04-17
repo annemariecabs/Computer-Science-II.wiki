@@ -46,20 +46,20 @@ For the **TicTacToeHashMap class** created for Assignment 7, view the <a href="h
 
 For the **TicTacToeMyHashMap class** created for Assignment 7, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/TicTacToeMyHashMap.html">TicTacToeMyHashMap Javadocs<a>.
 
-For the **Message** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Message.html">Message Javadocs<a>.
+For the **Message class** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Message.html">Message Javadocs<a>.
 
-For the **MessageListNode** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageListNode.html">MessageListNode Javadocs<a>.
+For the **MessageListNode class** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageListNode.html">MessageListNode Javadocs<a>.
 
-For the **MessagePriorityQueue** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessagePriorityQueue.html">MessagePriorityQueue Javadocs<a>.
+For the **MessagePriorityQueue class** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessagePriorityQueue.html">MessagePriorityQueue Javadocs<a>.
 
-For the **MessageQueue** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageQueue.html">MessageQueue Javadocs<a>.
+For the **MessageQueue class** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/MessageQueue.html">MessageQueue Javadocs<a>.
 
-For the **PriorityQueueTest** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PriorityQueueTest.html">PriorityQueueTest Javadocs<a>.
+For the **PriorityQueueTest class** created for Assignment 8, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PriorityQueueTest.html">PriorityQueueTest Javadocs<a>.
 
-For the **ChessSquarePanel** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/ChessSquarePanel.html">ChessSquarePanel Javadocs<a>.
+For the **ChessSquarePanel class** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/ChessSquarePanel.html">ChessSquarePanel Javadocs<a>.
 
-For the **Queen** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Queen.html">Queen Javadocs<a>.
+For the **Queen class** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/Queen.html">Queen Javadocs<a>.
 
-For the **PictureYourSolution** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PictureYourSolution.html">PictureYourSolution Javadocs<a>.
+For the **PictureYourSolution class** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/PictureYourSolution.html">PictureYourSolution Javadocs<a>.
 
-For the **EightQueens** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/EightQueens.html">EightQueens Javadocs<a>.
+For the **EightQueens class** created for Assignment 9, view the <a href="https://annemariecabs.github.io/Computer-Science-II/Javadocs/EightQueens.html">EightQueens Javadocs<a>.
